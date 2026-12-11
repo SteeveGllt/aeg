@@ -1,0 +1,98 @@
+.menu {
+  position: fixed;
+  z-index: 80;
+  inset: 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.menu__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(31, 31, 33, 0.5);
+}
+
+.menu__panel {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  width: min(100%, 22rem);
+  height: 100%;
+  padding: 1rem 1.25rem 2rem;
+  overflow: auto;
+  background: var(--color-white);
+  box-shadow: var(--shadow);
+}
+
+.menu__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.menu__logo {
+  width: 44px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.menu__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--color-light);
+  color: var(--color-dark);
+  cursor: pointer;
+}
+
+.menu__nav {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu__nav :deep(.menu__link) {
+  display: block;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid rgba(58, 58, 60, 0.1);
+  font-family: var(--font-title);
+  font-size: 1.55rem;
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.menu__call {
+  margin-top: 1.5rem;
+}
+
+.menu__social {
+  margin-top: 1.25rem;
+}
+
+.drawer-enter-active,
+.drawer-leave-active {
+  transition: opacity 0.2s ease;
+}
+
+.drawer-enter-active .menu__panel,
+.drawer-leave-active .menu__panel {
+  transition: transform 0.25s ease;
+}
+
+.drawer-enter-from,
+.drawer-leave-to {
+  opacity: 0;
+}
+
+.drawer-enter-from .menu__panel,
+.drawer-leave-to .menu__panel {
+  transform: translateX(100%);
+}

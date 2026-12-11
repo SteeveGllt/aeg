@@ -1,0 +1,102 @@
+.form {
+  padding: 1.25rem 1.15rem 1.4rem;
+  border-radius: var(--radius);
+  background: var(--color-white);
+  box-shadow: var(--shadow);
+}
+
+.form h2 {
+  margin: 0 0 1rem;
+  font-family: var(--font-title);
+  font-size: 1.7rem;
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: 0.03em;
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.form__status {
+  margin: 0 0 1rem;
+  padding: 0.75rem 0.85rem;
+  border-radius: 10px;
+  background: var(--color-light);
+  font-weight: 600;
+}
+
+.form__status--bad {
+  color: var(--color-primary-dark);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-top: 0.85rem;
+}
+
+.field label {
+  font-weight: 700;
+}
+
+.field__check label {
+  flex: 1;
+  font-weight: 500;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid rgba(58, 58, 60, 0.28);
+  border-radius: 10px;
+  background: var(--color-white);
+  color: var(--color-dark);
+}
+
+.field textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.field input[aria-invalid='true'],
+.field select[aria-invalid='true'],
+.field textarea[aria-invalid='true'] {
+  border-color: var(--color-primary);
+}
+
+.field__error {
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.field__check {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.55rem 0.7rem;
+}
+
+.field__check input {
+  width: 1.15rem;
+  height: 1.15rem;
+  min-height: 0;
+  margin-top: 0.2rem;
+}
+
+.field__check .field__error {
+  flex-basis: 100%;
+}
+
+.form__note {
+  margin: 0.45rem 0 0;
+  font-size: 0.9rem;
+}
+
+.form__submit {
+  margin-top: 1.15rem;
+}

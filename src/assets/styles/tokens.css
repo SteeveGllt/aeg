@@ -1,0 +1,17 @@
+/* Couleurs relevées sur le logo : bordeaux du A, gris du G. */
+:root {
+  --color-primary: #711C1F;
+  --color-primary-dark: #4E1216;
+  --color-primary-soft: rgba(113, 28, 31, 0.12);
+  --color-gray: #848482;
+  --color-dark: #3A3A3C;
+  --color-dark-900: #1F1F21;
+  --color-light: #F4F4F5;
+  --color-white: #FFFFFF;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --font-title: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-body: 'Inter', 'Inter Fallback', system-ui, sans-serif;
+  --header-height: 4.5rem;
+  --container: 1120px;
+}

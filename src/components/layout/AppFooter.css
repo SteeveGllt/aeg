@@ -1,0 +1,137 @@
+.footer {
+  position: relative;
+  margin-top: 1.5rem;
+  padding: 3.25rem 0 1.25rem;
+  background: var(--color-dark-900);
+  color: #f4f4f5;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: -14px;
+  right: 0;
+  left: 0;
+  height: 28px;
+  background: var(--color-primary);
+  clip-path: polygon(0 48%, 100% 0, 100% 58%, 0 100%);
+}
+
+.footer__grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.footer__home {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+.footer__logo {
+  width: 64px;
+  height: 60px;
+  padding: 0.3rem;
+  object-fit: contain;
+  background: var(--color-white);
+  border-radius: 12px;
+}
+
+.footer__name {
+  font-family: var(--font-title);
+  font-size: 1.7rem;
+  font-weight: 800;
+  font-style: italic;
+  line-height: 0.9;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.footer .footer__slogan {
+  margin: 0.75rem 0 0;
+}
+
+.footer .footer__heading {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-title);
+  font-size: 1.2rem;
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.footer__nav {
+  --nav-active: var(--color-white);
+}
+
+.footer__nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer__nav :deep(.nav-link) {
+  display: inline-block;
+  padding: 0.2rem 0;
+  color: #f4f4f5;
+  font-weight: 500;
+}
+
+.footer__nav :deep(.nav-link:hover),
+.footer__nav :deep(.nav-link.is-active) {
+  color: var(--color-white);
+  text-decoration: underline;
+  text-decoration-color: var(--color-primary);
+  text-underline-offset: 0.2em;
+}
+
+.footer__phone {
+  margin: 0.35rem 0 0;
+}
+
+.footer__phone a {
+  color: var(--color-white);
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer__phone a:hover {
+  color: var(--color-white);
+  text-decoration: underline;
+}
+
+.footer p {
+  margin: 0.45rem 0 0;
+}
+
+.footer__social {
+  margin-top: 0.85rem;
+}
+
+.footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  justify-content: space-between;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer__bottom p {
+  margin: 0;
+}
+
+.footer__bottom a {
+  color: #f4f4f5;
+}
+
+@media (min-width: 768px) {
+  .footer__grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+}
